@@ -1,37 +1,39 @@
 # Amir Hossein Kamari
 
-**Computer Engineering Student | Software Developer**
+**Computer Engineering Student · Aspiring Software Developer**
 
-I'm Amir Hossein Kamari, a Computer Engineering student passionate about building software that solves real problems. I enjoy exploring the intersection of automation, artificial intelligence, and networking to create efficient and scalable solutions.
+I build practical software projects focused on automation, backend development, and API integrations. I enjoy turning ideas into reliable tools and continuously improving my engineering skills.
 
-## About Me
+## Focus
 
-- 🎓 Studying Computer Engineering
-- 💻 Focused on software development with Python and TypeScript
-- 🤖 Exploring AI and automation technologies
-- 🌐 Interested in networking and system architecture
-- 📚 Always learning and experimenting with new tools
+- **Programming:** Python, TypeScript
+- **Backend & Automation:** Telegram Bot API, Redis, scheduled jobs
+- **Platforms:** Railway, Upstash
+- **Exploring:** Artificial intelligence, computer networking, and software architecture
 
-## Interests
+## Featured Project
 
-- **Software Development**: Writing clean, maintainable code
-- **Python & TypeScript**: Building applications and automation scripts
-- **Automation**: Streamlining workflows and reducing manual effort
-- **Artificial Intelligence**: Learning about ML/AI applications
-- **Networking**: Understanding how systems communicate
+### [AMIR Music Collection](https://github.com/kamari673/AMIR-Projects)
 
-## Projects
+A Telegram-based music submission and scheduled publishing system.
 
-### [AMIR-Projects](https://github.com/kamari673/AMIR-Projects)
+- Accepts audio submissions through a Telegram bot.
+- Queues submissions in Upstash Redis.
+- Publishes queued items through a separate scheduled service.
+- Runs as separate bot and scheduler services on Railway.
 
-A Telegram music submission and scheduled publishing system built with Redis and Railway. This project automates the process of collecting music submissions via Telegram and publishing them on a schedule.
+**Technologies:** TypeScript · Telegram Bot API · Upstash Redis · Railway
 
-## Skills & Technologies
+[View source code and project documentation →](https://github.com/kamari673/AMIR-Projects)
 
-- **Languages**: Python, TypeScript
-- **Tools & Platforms**: Redis, Railway
-- **Areas of Focus**: Software Development, Automation, AI, Networking
+## What I'm Working Toward
 
-## Contact
+I am developing my skills in software engineering, backend systems, automation, and networking, while building a public portfolio of practical projects.
 
-Feel free to reach out via [GitHub](https://github.com/kamari673) or open an issue in any of my repositories.
+## Connect
+
+- GitHub: [@kamari673](https://github.com/kamari673)
+
+---
+
+*Open to learning, collaboration, and meaningful software projects.*
