@@ -11,7 +11,14 @@ I build practical software projects focused on automation, backend development, 
 - **Platforms:** Railway, Upstash
 - **Exploring:** Artificial intelligence, computer networking, and software architecture
 
-## Featured Project
+## Featured Projects
+
+### [Volleyball Champions — Browser Game](https://github.com/kamari673/AMIR-Projects/tree/main/volleyball-champions)
+
+A Persian-language 2D volleyball game with five stages, four selectable characters, an AI opponent, keyboard and touch controls, webcam-based motion tracking, audio effects, scoring, and special attacks.
+
+- **[Play the live game](https://kamari673.github.io/AMIR-Projects/volleyball-champions/)**
+- [View source code and documentation](https://github.com/kamari673/AMIR-Projects/tree/main/volleyball-champions)
 
 ### [AMIR Music Collection](https://github.com/kamari673/AMIR-Projects)
 
